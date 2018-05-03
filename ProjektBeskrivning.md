@@ -1,0 +1,11 @@
+Projektet ska vara en inköpslista med ett login system. Man ska kunna registrera sig och sedan logga in. När man loggat in ska man kunna lägga till, ta bort och redigera inlägg i sin inköpslista. Första delen ska vara en inloggningssida där man ska kunna logga in och en länk till registrering. När man klickar på registrera ska man bli skickad till en sida tillägnad till registrering. Här ska man skriva in ett användarnamn och sitt lösenord 2 gånger. När man sedan loggar in ska man komma till en sida där man ska kunna lägga till listor och lägga till saker i sin lista. Eftersom att det är tänkt som en inköpslista ska man kunna skriva in både vara och antal. Efter att man “köpt” sin vara ska man kunna ta bort varan och sedan när allt är tomt ska man kunna ta bort hela lista.
+
+App.rb
+
+Här i skriven man sin ruby kod. Det är här i som man skriver sina get och post routes som skickar sina request och definierar vilken form av formulär det är. Här har man även Sql requests där man kommunicerar med sin databas och där man skapar sina sessioner. Sessioner är bitar man skickar med användaren när dom skickas till en annan route för att servern ska komma ihåg information från klienten.
+
+I views mappen ligger ens dynamiska sidor i from av erb eller slim. I sina slim/erb filer ligger ens formulär, Även ens html kod ligger här också men även ruby kod.
+
+Public mappen är de delad så att alla som besöker sidan kan se vad den innehåller. Här finns det en javascript map som innehåller javascript. En css map som innehåller css kod och även en img map för bilder. Varje fil i public mappen kan man se när man inspekterar hemsidan och ser vad den innehåller och vad raderna kod gör.  Css filerna ändrar man utseendet på sin hemsida i form av färg, struktur och hur sidan beter sig. Javascript är mer en verktyg där man får objekt att bete sig dynamiskt och inte statiskt. Man kan få rörelser och andra ändringar genom javascript.
+
+I db mappen ligger ens databas. I den sparar man all data som ska sparas permanent och inte tillfälligt. Det är man lägger till saker man gör på hemsidan. information såsom vad som ligger i en lista. vilka listor det finns och vilka användare som finns är sparade i databasen.
